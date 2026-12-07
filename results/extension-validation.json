@@ -1,0 +1,399 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/extension.json": "130a5f3c49e21f9fa505decbc7a63b189f0fc31d69d60a87981ee80b12e7a4d6",
+  "results/extension/analysis.json": "b4979e1bd686f54dc824f059c53c98f48c8eedcc49483b6a663d9b29887e7b7b"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "seed identities",
+   "ok": true,
+   "detail": "[1, 2, 3]"
+  },
+  {
+   "name": "target range",
+   "ok": true,
+   "detail": "[300, 699]"
+  },
+  {
+   "name": "n_samples is 800",
+   "ok": true,
+   "detail": "800"
+  },
+  {
+   "name": "seed 1 binary: hits keyed by the 400 targets in order",
+   "ok": true,
+   "detail": "400 keys"
+  },
+  {
+   "name": "seed 1 binary: explanations keyed in order, 5 distinct nodes, target first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 binary: hits recomputed from explanations",
+   "ok": true,
+   "detail": "0 of 400 differ"
+  },
+  {
+   "name": "seed 1 binary: n_perturbed_nodes 700",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "name": "seed 1 binary: hits within 1 to 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 binary: accuracy recomputed",
+   "ok": true,
+   "detail": "recomputed 0.845000, stored 0.845"
+  },
+  {
+   "name": "seed 1 mean: hits keyed by the 400 targets in order",
+   "ok": true,
+   "detail": "400 keys"
+  },
+  {
+   "name": "seed 1 mean: explanations keyed in order, 5 distinct nodes, target first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 mean: hits recomputed from explanations",
+   "ok": true,
+   "detail": "0 of 400 differ"
+  },
+  {
+   "name": "seed 1 mean: n_perturbed_nodes 700",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "name": "seed 1 mean: hits within 1 to 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 mean: accuracy recomputed",
+   "ok": true,
+   "detail": "recomputed 0.444000, stored 0.444"
+  },
+  {
+   "name": "seed 1 random: hits keyed by the 400 targets in order",
+   "ok": true,
+   "detail": "400 keys"
+  },
+  {
+   "name": "seed 1 random: hits within 1 to 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1 random: accuracy recomputed",
+   "ok": true,
+   "detail": "recomputed 0.450500, stored 0.4505"
+  },
+  {
+   "name": "seed 1: mechanism, mean-arm changed fraction is 0",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "seed 1: GCN test accuracy at least 0.80 on 70 test nodes",
+   "ok": true,
+   "detail": "0.9571 of 70"
+  },
+  {
+   "name": "seed 2 binary: hits keyed by the 400 targets in order",
+   "ok": true,
+   "detail": "400 keys"
+  },
+  {
+   "name": "seed 2 binary: explanations keyed in order, 5 distinct nodes, target first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 binary: hits recomputed from explanations",
+   "ok": true,
+   "detail": "0 of 400 differ"
+  },
+  {
+   "name": "seed 2 binary: n_perturbed_nodes 700",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "name": "seed 2 binary: hits within 1 to 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 binary: accuracy recomputed",
+   "ok": true,
+   "detail": "recomputed 0.781000, stored 0.781"
+  },
+  {
+   "name": "seed 2 mean: hits keyed by the 400 targets in order",
+   "ok": true,
+   "detail": "400 keys"
+  },
+  {
+   "name": "seed 2 mean: explanations keyed in order, 5 distinct nodes, target first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 mean: hits recomputed from explanations",
+   "ok": true,
+   "detail": "0 of 400 differ"
+  },
+  {
+   "name": "seed 2 mean: n_perturbed_nodes 700",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "name": "seed 2 mean: hits within 1 to 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 mean: accuracy recomputed",
+   "ok": true,
+   "detail": "recomputed 0.444000, stored 0.444"
+  },
+  {
+   "name": "seed 2 random: hits keyed by the 400 targets in order",
+   "ok": true,
+   "detail": "400 keys"
+  },
+  {
+   "name": "seed 2 random: hits within 1 to 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2 random: accuracy recomputed",
+   "ok": true,
+   "detail": "recomputed 0.455500, stored 0.4555"
+  },
+  {
+   "name": "seed 2: mechanism, mean-arm changed fraction is 0",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "seed 2: GCN test accuracy at least 0.80 on 70 test nodes",
+   "ok": true,
+   "detail": "0.8571 of 70"
+  },
+  {
+   "name": "seed 3 binary: hits keyed by the 400 targets in order",
+   "ok": true,
+   "detail": "400 keys"
+  },
+  {
+   "name": "seed 3 binary: explanations keyed in order, 5 distinct nodes, target first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 binary: hits recomputed from explanations",
+   "ok": true,
+   "detail": "0 of 400 differ"
+  },
+  {
+   "name": "seed 3 binary: n_perturbed_nodes 700",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "name": "seed 3 binary: hits within 1 to 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 binary: accuracy recomputed",
+   "ok": true,
+   "detail": "recomputed 0.841000, stored 0.841"
+  },
+  {
+   "name": "seed 3 mean: hits keyed by the 400 targets in order",
+   "ok": true,
+   "detail": "400 keys"
+  },
+  {
+   "name": "seed 3 mean: explanations keyed in order, 5 distinct nodes, target first",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 mean: hits recomputed from explanations",
+   "ok": true,
+   "detail": "0 of 400 differ"
+  },
+  {
+   "name": "seed 3 mean: n_perturbed_nodes 700",
+   "ok": true,
+   "detail": "700"
+  },
+  {
+   "name": "seed 3 mean: hits within 1 to 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 mean: accuracy recomputed",
+   "ok": true,
+   "detail": "recomputed 0.435500, stored 0.4355"
+  },
+  {
+   "name": "seed 3 random: hits keyed by the 400 targets in order",
+   "ok": true,
+   "detail": "400 keys"
+  },
+  {
+   "name": "seed 3 random: hits within 1 to 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3 random: accuracy recomputed",
+   "ok": true,
+   "detail": "recomputed 0.456000, stored 0.456"
+  },
+  {
+   "name": "seed 3: mechanism, mean-arm changed fraction is 0",
+   "ok": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "seed 3: GCN test accuracy at least 0.80 on 70 test nodes",
+   "ok": true,
+   "detail": "0.8429 of 70"
+  },
+  {
+   "name": "D_binary_minus_mean: motif mean equals pooled target difference",
+   "ok": true,
+   "detail": "0.381167 vs 0.381167"
+  },
+  {
+   "name": "D_binary_minus_mean: estimate matches analysis.json",
+   "ok": true,
+   "detail": "recomputed 0.381167, reported 0.381167"
+  },
+  {
+   "name": "D_binary_minus_mean: bootstrap interval matches analysis.json within 0.01",
+   "ok": true,
+   "detail": "recomputed [0.3388, 0.4143]"
+  },
+  {
+   "name": "mean_minus_random: motif mean equals pooled target difference",
+   "ok": true,
+   "detail": "-0.012833 vs -0.012833"
+  },
+  {
+   "name": "mean_minus_random: estimate matches analysis.json",
+   "ok": true,
+   "detail": "recomputed -0.012833, reported -0.012833"
+  },
+  {
+   "name": "mean_minus_random: bootstrap interval matches analysis.json within 0.01",
+   "ok": true,
+   "detail": "recomputed [-0.0252, -0.0008]"
+  },
+  {
+   "name": "discordant targets match analysis.json and floor 30",
+   "ok": true,
+   "detail": "996 of 1200"
+  },
+  {
+   "name": "per-seed binary accuracy matches analysis.json",
+   "ok": true,
+   "detail": "[0.845, 0.781, 0.841]"
+  },
+  {
+   "name": "per-seed mean accuracy matches analysis.json",
+   "ok": true,
+   "detail": "[0.444, 0.444, 0.4355]"
+  },
+  {
+   "name": "per-seed random accuracy matches analysis.json",
+   "ok": true,
+   "detail": "[0.4505, 0.4555, 0.456]"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap seeds 1 and 2",
+   "rejected": true
+  },
+  {
+   "name": "reorder: swap two targets' explanations order",
+   "rejected": true
+  },
+  {
+   "name": "score change: binary accuracy plus 0.01",
+   "rejected": true
+  },
+  {
+   "name": "score change: one mean-arm hit plus 1",
+   "rejected": true
+  },
+  {
+   "name": "membership change: replace a motif node in one explanation",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop one target",
+   "rejected": true
+  },
+  {
+   "name": "label flip: swap binary and mean arms in seed 1",
+   "rejected": true
+  },
+  {
+   "name": "mechanism change: mean-arm changed fraction 0.02",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "accuracy": {
+   "binary": [
+    0.845,
+    0.781,
+    0.841
+   ],
+   "mean": [
+    0.444,
+    0.444,
+    0.4355
+   ],
+   "random": [
+    0.4505,
+    0.4555,
+    0.456
+   ]
+  },
+  "D_binary_minus_mean": {
+   "estimate": 0.38116666666666665,
+   "ci95": [
+    0.3388333333333333,
+    0.4143333333333333
+   ]
+  },
+  "mean_minus_random": {
+   "estimate": -0.012833333333333334,
+   "ci95": [
+    -0.025166666666666667,
+    -0.0008291666666667272
+   ]
+  },
+  "discordant_targets": 996,
+  "primary_endpoint": 0.38116666666666665
+ }
+}

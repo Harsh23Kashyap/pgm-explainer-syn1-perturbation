@@ -1,0 +1,22 @@
+{"pairs": [
+ {"name": "light text", "fg": "#24222b", "bg": "#f6f5f2", "kind": "text"},
+ {"name": "light muted", "fg": "#55525e", "bg": "#f6f5f2", "kind": "text"},
+ {"name": "light text on card", "fg": "#24222b", "bg": "#ffffff", "kind": "text"},
+ {"name": "light muted on card", "fg": "#55525e", "bg": "#ffffff", "kind": "text"},
+ {"name": "light accent text", "fg": "#4a4a7a", "bg": "#f6f5f2", "kind": "text"},
+ {"name": "light accent on card", "fg": "#4a4a7a", "bg": "#ffffff", "kind": "text"},
+ {"name": "light button", "fg": "#ffffff", "bg": "#5a5a8a", "kind": "text"},
+ {"name": "light accent mark", "fg": "#5a5a8a", "bg": "#ffffff", "kind": "ui"},
+ {"name": "light mean mark", "fg": "#7a6f62", "bg": "#ffffff", "kind": "ui"},
+ {"name": "light rule", "fg": "#8c8896", "bg": "#f6f5f2", "kind": "ui"},
+ {"name": "dark text", "fg": "#e9e7ee", "bg": "#1c1b21", "kind": "text"},
+ {"name": "dark muted", "fg": "#b4b0bf", "bg": "#1c1b21", "kind": "text"},
+ {"name": "dark text on card", "fg": "#e9e7ee", "bg": "#26252c", "kind": "text"},
+ {"name": "dark muted on card", "fg": "#b4b0bf", "bg": "#26252c", "kind": "text"},
+ {"name": "dark accent text", "fg": "#b3b3dc", "bg": "#1c1b21", "kind": "text"},
+ {"name": "dark accent on card", "fg": "#b3b3dc", "bg": "#26252c", "kind": "text"},
+ {"name": "dark button", "fg": "#1c1b21", "bg": "#b3b3dc", "kind": "text"},
+ {"name": "dark accent mark", "fg": "#b3b3dc", "bg": "#26252c", "kind": "ui"},
+ {"name": "dark mean mark", "fg": "#b8ab9c", "bg": "#26252c", "kind": "ui"},
+ {"name": "dark rule", "fg": "#7d7988", "bg": "#1c1b21", "kind": "ui"}
+]}

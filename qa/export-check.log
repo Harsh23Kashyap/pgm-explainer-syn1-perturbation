@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/pgm-explainer-syn1-seed1-node300.json" website/dist/data.json
+exit 0
+PASS export: seed 1 node 300, binary 4 and mean 1 of 5, claims C1, C4, C5, C9
+

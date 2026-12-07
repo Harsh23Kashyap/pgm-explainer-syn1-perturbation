@@ -1,0 +1,4 @@
+# Structural tokens, not measurements. Licence versions named in Sources and licences.
+# Apache License 2.0 (GNNExplainer) and CC BY 4.0 (Unslop).
+2.0
+4.0

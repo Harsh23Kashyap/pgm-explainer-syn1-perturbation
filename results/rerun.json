@@ -1,0 +1,51 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked uv environment (environment/uv.lock), no rebuild; python -B -I, PYTHONDONTWRITEBYTECODE=1, XDG_CACHE_HOME and TORCH_HOME pointed at an empty temp dir, minimal env; new output directory results/rerun/",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- environment/.venv/bin/python -B -I -c <exec results/rerun/rerun_driver.py>",
+  "python3 validate/compare_rerun.py"
+ ],
+ "compared": [
+  "analysis.D_binary_minus_mean.estimate",
+  "analysis.mean_minus_random.estimate",
+  "analysis.accuracy.binary[0]",
+  "analysis.accuracy.binary[1]",
+  "analysis.accuracy.binary[2]",
+  "analysis.accuracy.mean[0]",
+  "analysis.accuracy.mean[1]",
+  "analysis.accuracy.mean[2]",
+  "analysis.accuracy.random[0]",
+  "analysis.accuracy.random[1]",
+  "analysis.accuracy.random[2]"
+ ],
+ "excluded_fields": [
+  "seconds",
+  "ci95 (same rng seed, compared informally via estimates)"
+ ],
+ "tolerances": {
+  "D_binary_minus_mean": 0.01,
+  "per-seed arm accuracy": 0.01
+ },
+ "exact_checks": {
+  "seed 1 binary hits identical": true,
+  "seed 1 binary explanations identical": true,
+  "seed 1 mean hits identical": true,
+  "seed 1 mean explanations identical": true,
+  "seed 1 random hits identical": true,
+  "seed 1 gcn identical": true,
+  "seed 2 binary hits identical": true,
+  "seed 2 binary explanations identical": true,
+  "seed 2 mean hits identical": true,
+  "seed 2 mean explanations identical": true,
+  "seed 2 random hits identical": true,
+  "seed 2 gcn identical": true,
+  "seed 3 binary hits identical": true,
+  "seed 3 binary explanations identical": true,
+  "seed 3 mean hits identical": true,
+  "seed 3 mean explanations identical": true,
+  "seed 3 random hits identical": true,
+  "seed 3 gcn identical": true
+ },
+ "matched": true,
+ "differences": []
+}

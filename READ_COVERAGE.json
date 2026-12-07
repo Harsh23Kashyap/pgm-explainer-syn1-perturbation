@@ -1,0 +1,93 @@
+{
+ "paper": {
+  "title": "PGM-Explainer: Probabilistic Graphical Model Explanations for Graph Neural Networks",
+  "version": "arXiv 2010.05788v1",
+  "url": "https://arxiv.org/abs/2010.05788",
+  "pdf_sha256": "fbb0de5bc31559470aa109160fdd5745bd71eea5df9a24693d1a9ee84e6b3156"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "2 Preliminaries",
+  "3 PGM-Explainer (3.1 Data Generation, 3.2 Variables Selections, 3.3 Structure Learning)",
+  "4 Experiments intro",
+  "4.1 Datasets and Experiment Settings",
+  "4.2 Results on Synthetic Datasets",
+  "5 Conclusion",
+  "Appendix F Algorithm 1",
+  "Appendix G Algorithm 2",
+  "Appendix I Table 4"
+ ],
+ "pages_total": 19,
+ "pages_read": 11,
+ "pages_skimmed": 8,
+ "figures_total": 6,
+ "figures_inspected": [
+  "Figure 1 (caption, text extraction)",
+  "Figure 2 (caption, text extraction)",
+  "Table 1",
+  "Table 2",
+  "Table 4"
+ ],
+ "code": {
+  "repo": "https://github.com/vunhatminh/PGMExplainer",
+  "commit": "715402aa9a014403815f518c4c7d9258eb49bbe9",
+  "license": "none (no LICENSE file)",
+  "files_read": [
+   {
+    "path": "PGM_Node/Explain_GNN/pgm_explainer.py",
+    "lines": 200
+   },
+   {
+    "path": "PGM_Node/Explain_GNN/explain_tasks.py",
+    "lines": 96
+   },
+   {
+    "path": "PGM_Node/Explain_GNN/evaluate_explanations.py",
+    "lines": 60
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "PGM_Graph/",
+   "reason": "graph classification (MNIST superpixels) is not the reproduced result"
+  },
+  {
+   "path": "Section 4.3 and Figure 5",
+   "reason": "Bitcoin and MNIST experiments skimmed, not reproduced"
+  },
+  {
+   "path": "Appendices A to E and H, references",
+   "reason": "proofs, additive-attribution discussion and references skimmed"
+  }
+ ],
+ "open_questions": [
+  "The paper says perturbed node features are set to the mean over all nodes (Section 3.1); the released node code draws random 0/1 features. Which one produced Table 2?",
+  "Table 2 accuracy is computed over top-k nodes with k equal to the motif size; the exact denominator (per node or pooled) needs evaluate_syn_explanation lines past 60."
+ ],
+ "pages_read_list": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  16,
+  18
+ ],
+ "pages_skimmed_list": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  17,
+  19
+ ]
+}
