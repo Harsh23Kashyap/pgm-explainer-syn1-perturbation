@@ -7,35 +7,39 @@
   <meta name="color-scheme" content="light dark">
   <title>PGM-Explainer on Syn 1: does the perturbation matter?</title>
   <meta name="description" content="An independent check of PGM-Explainer on the Syn 1 house-motif graph, comparing the released code's random 0/1 perturbation with the mean perturbation described in the paper.">
-  <script type="module" crossorigin src="/pgm-explainer-syn1-perturbation/assets/main-B7ahIzCX.js"></script>
-  <link rel="stylesheet" crossorigin href="/pgm-explainer-syn1-perturbation/assets/main-DeJlTUga.css">
+  <script type="module" crossorigin src="./assets/main-C2lfbBt_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-DhcpcMbh.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <svg class="mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-      <path d="M8 18 L20 6 L32 18 L32 34 L8 34 Z" fill="none" stroke="#5a5a8a" stroke-width="2"/>
-      <circle cx="20" cy="6" r="4" fill="#5a5a8a"/>
-      <circle cx="8" cy="18" r="4" fill="#5a5a8a"/>
-      <circle cx="32" cy="18" r="4" fill="#5a5a8a"/>
-      <circle cx="8" cy="34" r="4" fill="#5a5a8a"/>
-      <circle cx="32" cy="34" r="4" fill="#ffffff" stroke="#5a5a8a" stroke-width="2"/>
+      <path d="M8 18 L20 6 L32 18 L32 34 L8 34 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="20" cy="6" r="4" fill="currentColor"/>
+      <circle cx="8" cy="18" r="4" fill="currentColor"/>
+      <circle cx="32" cy="18" r="4" fill="currentColor"/>
+      <circle cx="8" cy="34" r="4" fill="currentColor"/>
+      <circle cx="32" cy="34" r="4" fill="var(--card)" stroke="currentColor" stroke-width="2"/>
     </svg>
     <p class="kicker">Independent study of PGM-Explainer (Vu and Thai)</p>
   </header>
   <main id="main">
     <section class="lead" aria-labelledby="question">
-      <h1 id="question">Does PGM-Explainer's Syn 1 accuracy depend on how it perturbs nodes?</h1>
-      <div class="split">
-        <div class="cell">
-          <h2>What the paper showed on Syn 1</h2>
-          <p>PGM-Explainer explains a graph neural network's prediction for one node by perturbing nearby nodes, watching how the prediction moves, and fitting a small Bayesian network over the nodes that matter. On Syn 1, a random base graph with five-node house motifs attached, the paper reports an explanation accuracy of 0.965 in Table 2: the share of explanation nodes that fall inside the target's own house.</p>
+      <div class="split hero-split">
+        <div class="hero-copy">
+          <p class="eyebrow">Syn 1 / 1,200 target nodes / 3 seeds</p>
+          <h1 id="question">When a perturbation changes nothing</h1>
+          <p class="intro">On this graph, every node has the same features. Replacing them with their mean leaves the input unchanged.</p>
+          <p class="finding">Random 0/1 perturbation scored <strong>0.822</strong> explanation accuracy; mean perturbation scored <strong>0.441</strong>. The paired gap was 0.381 (95% interval 0.339–0.414).</p>
+          <p class="hero-actions"><a class="action" href="#inspect">Compare the saved explanations <span aria-hidden="true">↗</span></a><a class="quiet-link" href="./original/">Original presentation</a></p>
         </div>
-        <div class="cell">
-          <h2>Our reproduction on Syn 1, released code's perturbation</h2>
-          <p class="figure"><span class="big">0.822</span> explanation accuracy on 1200 targets (seeds 1 to 3), against 0.965 reported. Our random-explainer control scored 0.454 on the same targets.</p>
+        <div class="hero-figure">
+          <p class="eyebrow">Explanation accuracy / 0–1</p>
+        <figure class="chart-wrap">
+          <figcaption id="chart-cap">Explanation accuracy on Syn 1, pooled over 1200 targets for our runs. The paper's value is the reported Table 2 number. The axis runs from 0 to 1.</figcaption>
+          <div id="chart" role="img" aria-labelledby="chart-cap"></div>
+        </figure>
           <p id="example" class="example">Loading a saved example</p>
-          <p><a class="action" href="#inspect">Inspect a house from our run</a></p>
         </div>
       </div>
     </section>
@@ -47,15 +51,7 @@
     </div>
 
     <div id="app" hidden>
-      <section aria-labelledby="ext-h">
-        <h2 id="ext-h">Our extension on Syn 1: random 0/1 against mean perturbation</h2>
-        <p>The paper's Section 3.1 describes perturbing a node by setting its features to the mean over all nodes. The released code instead draws random 0/1 features. This is a difference in setup, and on Syn 1 it matters: every node carries the same constant feature vector, so the mean equals the original input. With mean perturbation no prediction changed on any of the 3 seeds.</p>
-        <figure class="chart-wrap">
-          <figcaption id="chart-cap">Explanation accuracy on Syn 1, pooled over 1200 targets for our runs. The paper's value is the reported Table 2 number. The axis runs from 0 to 1.</figcaption>
-          <div id="chart" role="img" aria-labelledby="chart-cap"></div>
-        </figure>
-        <p>On the same 1200 targets, random 0/1 perturbation scored 0.822 and mean perturbation 0.441. The difference is 0.381, with a 95 percent interval of 0.339 to 0.414. Mean perturbation minus the random explainer was -0.013 (interval -0.025 to -0.001), and 996 of 1200 targets had different hit counts between the two perturbations.</p>
-      </section>
+
 
       <section id="inspect" aria-labelledby="inspect-h" tabindex="-1">
         <h2 id="inspect-h">House inspector: one target from our Syn 1 run</h2>
@@ -84,6 +80,28 @@
         <p class="muted">The file carries the data hash and claim ids. Check it with <code>python3 website/tools/check_export.py &lt;file&gt;</code> from the study folder.</p>
       </section>
 
+      <details class="study-context">
+        <summary>The paper result and our reproduction</summary>
+        <p>Original question: Does PGM-Explainer's Syn 1 accuracy depend on how it perturbs nodes?</p>
+      <div class="split">
+        <div class="cell">
+          <h2>What the paper showed on Syn 1</h2>
+          <p>PGM-Explainer explains a graph neural network's prediction for one node by perturbing nearby nodes, watching how the prediction moves, and fitting a small Bayesian network over the nodes that matter. On Syn 1, a random base graph with five-node house motifs attached, the paper reports an explanation accuracy of 0.965 in Table 2: the share of explanation nodes that fall inside the target's own house.</p>
+        </div>
+        <div class="cell">
+          <h2>Our reproduction on Syn 1, released code's perturbation</h2>
+          <p class="figure"><span class="big">0.822</span> explanation accuracy on 1200 targets (seeds 1 to 3), against 0.965 reported. Our random-explainer control scored 0.454 on the same targets.</p>
+          <p><a class="action" href="#inspect">Inspect a house from our run</a></p>
+        </div>
+      </div>
+      </details>
+      <details id="extension">
+        <summary>What changed between the two perturbations</summary>
+        <h2 id="ext-h">Our extension on Syn 1: random 0/1 against mean perturbation</h2>
+        <p>The paper's Section 3.1 describes perturbing a node by setting its features to the mean over all nodes. The released code instead draws random 0/1 features. This is a difference in setup, and on Syn 1 it matters: every node carries the same constant feature vector, so the mean equals the original input. With mean perturbation no prediction changed on any of the 3 seeds.</p>
+
+        <p>On the same 1200 targets, random 0/1 perturbation scored 0.822 and mean perturbation 0.441. The difference is 0.381, with a 95 percent interval of 0.339 to 0.414. Mean perturbation minus the random explainer was -0.013 (interval -0.025 to -0.001), and 996 of 1200 targets had different hit counts between the two perturbations.</p>
+      </details>
       <details>
         <summary>The paper: what it set out to do and its method</summary>
         <p>Vu and Thai ask for explanations of graph neural network predictions that show dependencies between nodes, not only a score per node. For a target node, PGM-Explainer perturbs the features of nodes in its neighbourhood many times, records which perturbations change the prediction, keeps the nodes whose state is dependent on the prediction by a chi-square test, and learns a Bayesian network over them. The explanation is that set of nodes. On Syn 1 the right answer is known: a target inside a house should be explained by the other nodes of that house.</p>
@@ -120,6 +138,7 @@
   <footer>
     <p>Built by Harsh Kashyap.</p>
     <p>An independent study of "PGM-Explainer: Probabilistic Graphical Model Explanations for Graph Neural Networks"; not affiliated with or endorsed by its authors.</p>
+    <p><a href="https://github.com/Harsh23Kashyap/pgm-explainer-syn1-perturbation">Source and saved evidence</a></p>
   </footer>
-<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/pgm-explainer-syn1-perturbation">Source and supplied research evidence</a></p></body>
+</body>
 </html>
