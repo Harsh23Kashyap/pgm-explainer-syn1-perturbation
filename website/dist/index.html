@@ -8,6 +8,12 @@
   <meta name="description" content="An independent check of PGM-Explainer on the Syn 1 house-motif graph, comparing the released code's random 0/1 perturbation with the mean perturbation described in the paper.">
   <script type="module" crossorigin src="/pgm-explainer-syn1-perturbation/assets/main-C2lfbBt_.js"></script>
   <link rel="stylesheet" crossorigin href="/pgm-explainer-syn1-perturbation/assets/main-DhcpcMbh.css">
+<style>
+@media (max-width: 500px) {
+  main code { word-break: break-all; }
+  #question { overflow-wrap: anywhere; hyphens: auto; }
+}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -22,7 +28,7 @@
     </svg>
     <p class="kicker">Independent study of PGM-Explainer (Vu and Thai)</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="lead" aria-labelledby="question">
       <div class="split hero-split">
         <div class="hero-copy">
@@ -96,14 +102,14 @@
       </div>
       </details>
       <details id="extension">
-        <summary>What changed between the two perturbations</summary>
+        <summary>What each perturbation changes in the input</summary>
         <h2 id="ext-h">Our extension on Syn 1: random 0/1 against mean perturbation</h2>
         <p>The paper's Section 3.1 describes perturbing a node by setting its features to the mean over all nodes. The released code instead draws random 0/1 features. This is a difference in setup, and on Syn 1 it matters: every node carries the same constant feature vector, so the mean equals the original input. With mean perturbation no prediction changed on any of the 3 seeds.</p>
 
         <p>On the same 1200 targets, random 0/1 perturbation scored 0.822 and mean perturbation 0.441. The difference is 0.381, with a 95 percent interval of 0.339 to 0.414. Mean perturbation minus the random explainer was -0.013 (interval -0.025 to -0.001), and 996 of 1200 targets had different hit counts between the two perturbations.</p>
       </details>
       <details>
-        <summary>The paper: what it set out to do and its method</summary>
+        <summary>How PGM-Explainer tests which nodes matter</summary>
         <p>Vu and Thai ask for explanations of graph neural network predictions that show dependencies between nodes, not only a score per node. For a target node, PGM-Explainer perturbs the features of nodes in its neighbourhood many times, records which perturbations change the prediction, keeps the nodes whose state is dependent on the prediction by a chi-square test, and learns a Bayesian network over them. The explanation is that set of nodes. On Syn 1 the right answer is known: a target inside a house should be explained by the other nodes of that house.</p>
       </details>
       <details>
