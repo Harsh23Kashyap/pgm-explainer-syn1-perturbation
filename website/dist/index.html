@@ -3,12 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
   <title>PGM-Explainer on Syn 1: does the perturbation matter?</title>
   <meta name="description" content="An independent check of PGM-Explainer on the Syn 1 house-motif graph, comparing the released code's random 0/1 perturbation with the mean perturbation described in the paper.">
-  <script type="module" crossorigin src="./assets/main-C2lfbBt_.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-DhcpcMbh.css">
+  <script type="module" crossorigin src="/pgm-explainer-syn1-perturbation/assets/main-C2lfbBt_.js"></script>
+  <link rel="stylesheet" crossorigin href="/pgm-explainer-syn1-perturbation/assets/main-DhcpcMbh.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -28,7 +27,8 @@
       <div class="split hero-split">
         <div class="hero-copy">
           <p class="eyebrow">Syn 1 / 1,200 target nodes / 3 seeds</p>
-          <h1 id="question">When a perturbation changes nothing</h1>
+          <h1 id="question">What happens when a graph explanation leaves the input unchanged?</h1>
+      <p><strong>On 1,200 targets from the constant-feature graph, random replacements scored 82.2% and mean replacement scored 44.1%.</strong></p>
           <p class="intro">On this graph, every node has the same features. Replacing them with their mean leaves the input unchanged.</p>
           <p class="finding">Random 0/1 perturbation scored <strong>0.822</strong> explanation accuracy; mean perturbation scored <strong>0.441</strong>. The paired gap was 0.381 (95% interval 0.339–0.414).</p>
           <p class="hero-actions"><a class="action" href="#inspect">Compare the saved explanations <span aria-hidden="true">↗</span></a><a class="quiet-link" href="./original/">Original presentation</a></p>
@@ -46,7 +46,7 @@
 
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" hidden>
-      <p>The saved results could not be loaded, so the chart and the house inspector are empty. Check your connection and try again.</p>
+      <p>Couldn’t load the saved results. Check your connection and try again.</p>
       <button id="retry" type="button">Retry</button>
     </div>
 

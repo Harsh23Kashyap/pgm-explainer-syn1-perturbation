@@ -1,5 +1,7 @@
 # Mean against random 0/1 perturbation in PGM-Explainer on Syn 1
 
+[Open the interactive study](https://harsh23kashyap.github.io/pgm-explainer-syn1-perturbation/)
+
 An independent study of "PGM-Explainer: Probabilistic Graphical Model Explanations for Graph Neural Networks" (Minh N. Vu and My T. Thai, NeurIPS 2020, arXiv 2010.05788); not affiliated with or endorsed by its authors.
 
 Built by Harsh Kashyap.
